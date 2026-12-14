@@ -1,0 +1,46 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	intake(intake)
+	assess_request(assess_request)
+	clarify(clarify)
+	plan(plan)
+	review_plan(review_plan)
+	fetch_agent(fetch_agent)
+	fetch_tools(fetch_tools)
+	check_coverage(check_coverage)
+	broaden(broaden)
+	prepare_analysis(prepare_analysis)
+	analyse_batch(analyse_batch)
+	aggregate(aggregate)
+	write_brief(write_brief)
+	remember(remember)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> intake;
+	aggregate --> write_brief;
+	analyse_batch --> aggregate;
+	assess_request -.-> clarify;
+	assess_request -.-> plan;
+	broaden --> fetch_agent;
+	check_coverage -.-> broaden;
+	check_coverage -.-> prepare_analysis;
+	clarify --> assess_request;
+	fetch_agent -.-> check_coverage;
+	fetch_agent -.-> fetch_tools;
+	fetch_tools --> fetch_agent;
+	intake --> assess_request;
+	plan -.-> fetch_agent;
+	plan -.-> review_plan;
+	prepare_analysis -.-> aggregate;
+	prepare_analysis -.-> analyse_batch;
+	review_plan -.-> fetch_agent;
+	review_plan -.-> plan;
+	write_brief --> remember;
+	remember --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc
