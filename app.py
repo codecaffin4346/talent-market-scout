@@ -5,8 +5,16 @@
 from __future__ import annotations
 
 import json
+import os
 
 import streamlit as st
+
+try:
+    for _k, _v in st.secrets.items():
+        if isinstance(_v, (str, int, float, bool)):
+            os.environ.setdefault(_k, str(_v))
+except Exception:
+    pass
 
 from scout.cli import LABELS
 from scout.graph import build_graph
