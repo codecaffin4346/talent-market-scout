@@ -1,0 +1,318 @@
+{
+  "role": "Software Engineer",
+  "location": "Austin",
+  "generated_at": "2026-12-14T19:47:00+00:00",
+  "summary": "The Austin market for Software Engineers shows strong activity with 107 relevant postings from 56 distinct employers. Compensation disclosures indicate a median annual salary of $169,050 USD, while demand centres around core languages like Java and Python.",
+  "insights": [
+    {
+      "statement": "There are 107 relevant Software Engineer postings tracked in Austin.",
+      "confidence": "High",
+      "n_postings": 107,
+      "basis": "107 postings in 'volume' data"
+    },
+    {
+      "statement": "Postings are fresh, with 33.6 percent posted in the last 7 days and a median age of 9.0 days.",
+      "confidence": "High",
+      "n_postings": 107,
+      "basis": "107 postings in 'recency' data"
+    },
+    {
+      "statement": "Hiring is distributed across 56 distinct employers, led by Amazon and Elastic with 11 postings each.",
+      "confidence": "High",
+      "n_postings": 107,
+      "basis": "107 postings in 'employers' data"
+    },
+    {
+      "statement": "Salary data across 24 disclosures shows a median of $169,050 USD per year, with the 25th percentile at $133,488 and the 75th percentile at $181,900.",
+      "confidence": "Medium",
+      "n_postings": 24,
+      "basis": "24 postings in 'salary' data"
+    },
+    {
+      "statement": "Pay is disclosed on 22.4 percent of the 107 postings.",
+      "confidence": "High",
+      "n_postings": 107,
+      "basis": "107 postings in 'pay_disclosure' data"
+    },
+    {
+      "statement": "Top demanded technical skills include Java and Python, each appearing in 5 postings (8.2 percent).",
+      "confidence": "Medium",
+      "n_postings": 61,
+      "basis": "61 postings in 'skills' data; no skill appears in >15% of postings, downgraded one level"
+    }
+  ],
+  "recommendations": {
+    "job_title": "Software Engineer Talent Market Brief: Austin",
+    "salary_band": {
+      "currency": "USD",
+      "period": "year",
+      "low": 133488.0,
+      "median": 169050.0,
+      "high": 181900.0,
+      "n_postings": 24,
+      "note": "Middle 50% of disclosed annualised pay."
+    },
+    "lead_skills": [
+      "Java",
+      "Python",
+      "Linux"
+    ]
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "High volume and recency with many distinct employers chasing talent make this a competitive market."
+  },
+  "run_notes": {
+    "request": "Engineer, Texas",
+    "questions_asked": [
+      "Which engineering discipline are you hiring for? (e.g., Software, Civil, Mechanical, Electrical)",
+      "Which city or metro area in Texas should the search focus on? (e.g., Austin, Dallas, Houston, San Antonio)"
+    ],
+    "answers_given": [
+      "Software engineer (backend / full-stack)",
+      "Austin metro area"
+    ],
+    "search_plan": {
+      "title_variants": [
+        "Software Engineer",
+        "Software Developer",
+        "Backend Software Engineer"
+      ],
+      "broader_titles": [
+        "Full Stack Engineer",
+        "Back End Engineer"
+      ],
+      "country": "us",
+      "where": "Austin, TX",
+      "max_days_old": 30,
+      "target_postings": 200,
+      "rationale": "Software Engineer role in Austin TX is a high volume market; targeting specific titles first."
+    },
+    "search_attempts": 1,
+    "postings_fetched": 112,
+    "postings_analysed": 108,
+    "postings_relevant": 107,
+    "batches": 3,
+    "assumptions": [
+      "Defaulted country to United States (us) for Texas."
+    ],
+    "warnings": []
+  },
+  "stats": {
+    "n_analysed": 108,
+    "n_relevant": 107,
+    "n_not_relevant": 1,
+    "currency": "USD",
+    "recency": {
+      "n": 107,
+      "median_age_days": 9.0,
+      "pct_last_7d": 33.6,
+      "pct_last_30d": 100.0
+    },
+    "employers": {
+      "n": 107,
+      "distinct": 56,
+      "top": [
+        {
+          "name": "Amazon",
+          "postings": 11
+        },
+        {
+          "name": "Elastic",
+          "postings": 11
+        },
+        {
+          "name": "Oracle",
+          "postings": 7
+        },
+        {
+          "name": "Oracle Corporation",
+          "postings": 7
+        },
+        {
+          "name": "IBM",
+          "postings": 4
+        },
+        {
+          "name": "Coinbase",
+          "postings": 3
+        },
+        {
+          "name": "Procore",
+          "postings": 3
+        },
+        {
+          "name": "Care.com",
+          "postings": 2
+        },
+        {
+          "name": "Fathom Management LLC",
+          "postings": 2
+        },
+        {
+          "name": "Visa",
+          "postings": 2
+        }
+      ],
+      "top5_share_pct": 37.4
+    },
+    "salary": {
+      "n": 24,
+      "currency": "USD",
+      "period": "year",
+      "pct_disclosed": 22.4,
+      "n_adzuna_predicted_excluded": 84,
+      "n_period_inferred": 0,
+      "n_non_annual": 1,
+      "n_converted_currency": 0,
+      "posting_ids": [
+        "adzuna-us-6001190820",
+        "adzuna-us-6001012042",
+        "adzuna-us-6000935031",
+        "adzuna-us-6000450672",
+        "adzuna-us-5999247465",
+        "adzuna-us-5999028462",
+        "adzuna-us-5997432173",
+        "adzuna-us-5997015107",
+        "adzuna-us-5996272974",
+        "adzuna-us-5996272946",
+        "adzuna-us-5994422570",
+        "adzuna-us-5992220861",
+        "adzuna-us-5992068209",
+        "adzuna-us-5991794359",
+        "adzuna-us-5984652215",
+        "adzuna-us-5978996928",
+        "adzuna-us-5975947797",
+        "adzuna-us-5973565856",
+        "adzuna-us-5971749645",
+        "adzuna-us-5971557628",
+        "adzuna-us-5971432942",
+        "adzuna-us-5970238195",
+        "adzuna-us-5969760563",
+        "adzuna-us-5968756436"
+      ],
+      "p25": 133488,
+      "median": 169050,
+      "p75": 181900,
+      "min": 88400,
+      "max": 520000,
+      "spread_ratio": 0.29
+    },
+    "skills": {
+      "n": 61,
+      "top": [
+        {
+          "skill": "Java",
+          "postings": 5,
+          "pct": 8.2
+        },
+        {
+          "skill": "Python",
+          "postings": 5,
+          "pct": 8.2
+        },
+        {
+          "skill": "Linux",
+          "postings": 4,
+          "pct": 6.6
+        },
+        {
+          "skill": "C++",
+          "postings": 3,
+          "pct": 4.9
+        },
+        {
+          "skill": "C C++",
+          "postings": 3,
+          "pct": 4.9
+        },
+        {
+          "skill": "Apis",
+          "postings": 3,
+          "pct": 4.9
+        },
+        {
+          "skill": "AI",
+          "postings": 3,
+          "pct": 4.9
+        },
+        {
+          "skill": "NET",
+          "postings": 2,
+          "pct": 3.3
+        },
+        {
+          "skill": ".NET",
+          "postings": 2,
+          "pct": 3.3
+        },
+        {
+          "skill": "C#",
+          "postings": 2,
+          "pct": 3.3
+        },
+        {
+          "skill": "GCP",
+          "postings": 2,
+          "pct": 3.3
+        },
+        {
+          "skill": "4g LTE",
+          "postings": 2,
+          "pct": 3.3
+        },
+        {
+          "skill": "5g NR",
+          "postings": 2,
+          "pct": 3.3
+        },
+        {
+          "skill": "Lucene",
+          "postings": 2,
+          "pct": 3.3
+        },
+        {
+          "skill": "TypeScript",
+          "postings": 2,
+          "pct": 3.3
+        }
+      ],
+      "distinct": 126
+    },
+    "seniority": {
+      "n": 79,
+      "breakdown": {
+        "senior": 34,
+        "unknown": 28,
+        "lead": 22,
+        "mid": 19,
+        "junior": 3,
+        "intern": 1
+      }
+    },
+    "work_mode": {
+      "n": 107,
+      "pct_remote_mentioned": 7.5,
+      "pct_hybrid_mentioned": 3.7
+    },
+    "contract_type": {
+      "n": 14,
+      "contract_type": {
+        "contract": 8,
+        "permanent": 6
+      },
+      "contract_time": {
+        "full_time": 53
+      }
+    },
+    "volume": {
+      "n": 107,
+      "relevant_postings": 107
+    },
+    "pay_disclosure": {
+      "n": 107,
+      "pct_disclosed": 22.4
+    },
+    "batches": 3
+  }
+}

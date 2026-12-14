@@ -1,0 +1,287 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "generated_at": "2026-12-14T19:38:59+00:00",
+  "summary": "The Bangalore market for Data Analysts is active and competitive, featuring 65 relevant postings from 55 distinct employers. A significant 41.5% of roles were posted within the last 7 days, indicating strong and immediate hiring demand.",
+  "insights": [
+    {
+      "statement": "We analysed 65 relevant postings out of 129 total postings for Data Analyst in Bangalore.",
+      "confidence": "High",
+      "n_postings": 65,
+      "basis": "65 postings in 'volume' data"
+    },
+    {
+      "statement": "Postings show high activity with 41.5% posted in the last 7 days and a median age of 8.9 days.",
+      "confidence": "High",
+      "n_postings": 65,
+      "basis": "65 postings in 'recency' data"
+    },
+    {
+      "statement": "Demand is driven by 55 distinct employers, led by Eurofins GSC IT DC with 3 postings.",
+      "confidence": "High",
+      "n_postings": 65,
+      "basis": "65 postings in 'employers' data"
+    },
+    {
+      "statement": "Salary data is based on 4 disclosures, showing a median annual salary of 1,525,000 INR.",
+      "confidence": "Low",
+      "n_postings": 4,
+      "basis": "4 postings in 'salary' data"
+    },
+    {
+      "statement": "The top demanded skills include Business Intelligence, Reporting, Data Analytics, SQL, and AI, each appearing in 5 postings (14.3%).",
+      "confidence": "Medium",
+      "n_postings": 35,
+      "basis": "35 postings in 'skills' data; no skill appears in >15% of postings, downgraded one level"
+    }
+  ],
+  "recommendations": {
+    "job_title": "Talent Market Brief: Data Analyst in Bangalore",
+    "salary_band": {
+      "currency": "INR",
+      "period": "year",
+      "low": 1237500.0,
+      "median": 1525000.0,
+      "high": 1687500.0,
+      "n_postings": 4,
+      "note": "Middle 50% of disclosed annualised pay."
+    },
+    "lead_skills": [
+      "Business Intelligence",
+      "Reporting",
+      "Data Analytics",
+      "SQL",
+      "AI"
+    ]
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "High posting volume, strong recency, and 55 distinct employers chasing the profile make this a competitive market."
+  },
+  "run_notes": {
+    "request": "Data Analyst, Bangalore",
+    "questions_asked": [],
+    "answers_given": [],
+    "search_plan": {
+      "title_variants": [
+        "Data Analyst",
+        "Business Data Analyst",
+        "Analytics Analyst"
+      ],
+      "broader_titles": [
+        "Business Analyst",
+        "Data Analytics Professional"
+      ],
+      "country": "in",
+      "where": "Bangalore",
+      "max_days_old": 30,
+      "target_postings": 200,
+      "rationale": "Standard search for Data Analyst roles in Bangalore across any seniority."
+    },
+    "search_attempts": 1,
+    "postings_fetched": 141,
+    "postings_analysed": 129,
+    "postings_relevant": 65,
+    "batches": 3,
+    "assumptions": [
+      "Standard Data Analyst role in Bangalore, India"
+    ],
+    "warnings": []
+  },
+  "stats": {
+    "n_analysed": 129,
+    "n_relevant": 65,
+    "n_not_relevant": 64,
+    "currency": "INR",
+    "recency": {
+      "n": 65,
+      "median_age_days": 8.9,
+      "pct_last_7d": 41.5,
+      "pct_last_30d": 98.5
+    },
+    "employers": {
+      "n": 65,
+      "distinct": 55,
+      "top": [
+        {
+          "name": "Eurofins GSC IT DC",
+          "postings": 3
+        },
+        {
+          "name": "Target",
+          "postings": 2
+        },
+        {
+          "name": "Paytm",
+          "postings": 2
+        },
+        {
+          "name": "Labcorp",
+          "postings": 2
+        },
+        {
+          "name": "BlackRock",
+          "postings": 2
+        },
+        {
+          "name": "Apna",
+          "postings": 2
+        },
+        {
+          "name": "Smiths Detection",
+          "postings": 2
+        },
+        {
+          "name": "Euromonitor",
+          "postings": 2
+        },
+        {
+          "name": "eBay",
+          "postings": 2
+        },
+        {
+          "name": "Amazon",
+          "postings": 1
+        }
+      ],
+      "top5_share_pct": 16.9
+    },
+    "salary": {
+      "n": 4,
+      "currency": "INR",
+      "period": "year",
+      "pct_disclosed": 6.2,
+      "n_adzuna_predicted_excluded": 0,
+      "n_period_inferred": 0,
+      "n_non_annual": 0,
+      "n_converted_currency": 0,
+      "posting_ids": [
+        "adzuna-in-5997996462",
+        "adzuna-in-5993596793",
+        "adzuna-in-5987233012",
+        "adzuna-in-5967974292"
+      ],
+      "p25": 1237500,
+      "median": 1525000,
+      "p75": 1687500,
+      "min": 600000,
+      "max": 1950000,
+      "spread_ratio": 0.3
+    },
+    "skills": {
+      "n": 35,
+      "top": [
+        {
+          "skill": "Business Intelligence",
+          "postings": 5,
+          "pct": 14.3
+        },
+        {
+          "skill": "Reporting",
+          "postings": 5,
+          "pct": 14.3
+        },
+        {
+          "skill": "Data Analytics",
+          "postings": 5,
+          "pct": 14.3
+        },
+        {
+          "skill": "SQL",
+          "postings": 5,
+          "pct": 14.3
+        },
+        {
+          "skill": "AI",
+          "postings": 5,
+          "pct": 14.3
+        },
+        {
+          "skill": "Analytics",
+          "postings": 4,
+          "pct": 11.4
+        },
+        {
+          "skill": "Data Analysis",
+          "postings": 4,
+          "pct": 11.4
+        },
+        {
+          "skill": "Data Science",
+          "postings": 3,
+          "pct": 8.6
+        },
+        {
+          "skill": "Python",
+          "postings": 3,
+          "pct": 8.6
+        },
+        {
+          "skill": "BI",
+          "postings": 2,
+          "pct": 5.7
+        },
+        {
+          "skill": "Dashboards",
+          "postings": 2,
+          "pct": 5.7
+        },
+        {
+          "skill": "Statistics",
+          "postings": 2,
+          "pct": 5.7
+        },
+        {
+          "skill": "Data Integration",
+          "postings": 2,
+          "pct": 5.7
+        },
+        {
+          "skill": "Automation",
+          "postings": 2,
+          "pct": 5.7
+        },
+        {
+          "skill": "Power BI",
+          "postings": 2,
+          "pct": 5.7
+        }
+      ],
+      "distinct": 60
+    },
+    "seniority": {
+      "n": 33,
+      "breakdown": {
+        "unknown": 32,
+        "senior": 27,
+        "mid": 3,
+        "lead": 2,
+        "junior": 1
+      }
+    },
+    "work_mode": {
+      "n": 65,
+      "pct_remote_mentioned": 0.0,
+      "pct_hybrid_mentioned": 0.0
+    },
+    "contract_type": {
+      "n": 5,
+      "contract_type": {
+        "permanent": 2,
+        "contract": 3
+      },
+      "contract_time": {
+        "full_time": 31
+      }
+    },
+    "volume": {
+      "n": 65,
+      "relevant_postings": 65
+    },
+    "pay_disclosure": {
+      "n": 65,
+      "pct_disclosed": 6.2
+    },
+    "batches": 3
+  }
+}
